@@ -44,13 +44,3 @@ document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
         }
     });
 });
-
-// ===== FORMULAIRE DE CONTACT (simulation) =====
-const contactForm = document.querySelector('.contact-form');
-if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        alert('Merci pour votre message ! Je vous répondrai dès que possible.');
-        this.reset();
-    });
-}
