@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recherche – Abdallah Houmadi SOIRFANE</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== EN-TÊTE ===== -->
+<header class="header">
+    <div class="container header-container">
+        <div class="header-avatar">
+            <img src="assets/img/profile.jpg" alt="Abdallah Houmadi SOIRFANE" />
+        </div>
+        <div class="header-text">
+            <h1>Abdallah Houmadi SOIRFANE</h1>
+            <p class="subtitle">Master en Probabilités, Analyse, Statistique et Applications</p>
+        </div>
+    </div>
+</header>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar">
+    <div class="container nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> À propos</a></li>
+            <li><a href="research.html" class="active"><i class="fas fa-flask"></i> Recherche</a></li>
+            <li><a href="projects.html"><i class="fas fa-code"></i> Projets</a></li>
+            <li><a href="publications.html"><i class="fas fa-book"></i> Publications</a></li>
+            <li><a href="presentations.html"><i class="fas fa-chalkboard-teacher"></i> Présentations</a></li>
+            <li><a href="teaching.html"><i class="fas fa-graduation-cap"></i> Enseignement</a></li>
+            <li><a href="blog.html"><i class="fas fa-pen-fancy"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+        <div class="nav-toggle" id="nav-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== SECTION : RECHERCHE ===== -->
+<section class="section">
+    <div class="container">
+        <h2><i class="fas fa-flask"></i> Projet de thèse</h2>
+        <div class="research-detail">
+            <h3>Apprentissage continu et modèles du monde à courbure mixte : vers une planification hiérarchique adaptative par renforcement</h3>
+            <p><strong>Encadrement :</strong> Pr. Amir Aboubacar (LMRS, Rouen) – Dr. Abdoul-hafar Halassi Bacar (LMSIA, Comores) – Dr. Laure Berti-Equille (IRD, ESPACE-DEV)</p>
+
+            <h4>Résumé</h4>
+            <p>
+                Cette thèse propose de structurer l'espace latent d'un modèle du monde <strong>JEPA</strong> comme une variété riemannienne 
+                produit à <strong>courbure mixte</strong> (hyperbolique × sphérique × euclidienne), couplée à un planificateur hiérarchique 
+                entraîné par renforcement et à des mécanismes d'apprentissage continu inspirés des neurosciences.
+            </p>
+
+            <h4>Objectifs scientifiques</h4>
+            <ul>
+                <li>Développer un encodeur JEPA sur une variété produit à courbure mixte.</li>
+                <li>Concevoir un planificateur hiérarchique (manager/worker) entraîné par RL.</li>
+                <li>Intégrer un mécanisme d'apprentissage continu (régularisation Fisher-Rao + mémoire duale).</li>
+                <li>Valider le système sur des benchmarks (Atari 100k, DMControl).</li>
+                <li>Déployer un prototype dans le secteur de la santé aux Comores (D-CARE).</li>
+            </ul>
+
+            <h4>Applications</h4>
+            <ul>
+                <li><strong>Numérisation du carnet médical</strong> : centralisation et anonymisation des données de santé.</li>
+                <li><strong>Aide au diagnostic continu</strong> : analyse des séquences de consultations médicales.</li>
+                <li><strong>Suivi en temps réel des personnes âgées</strong> : prédiction des paramètres vitaux.</li>
+            </ul>
+            <a href="assets/pdf/these_projet_SOIRFANE.pdf" class="btn btn-primary" download>
+                <i class="fas fa-download"></i> Télécharger le projet de thèse (PDF)
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PIED DE PAGE ===== -->
+<footer class="footer">
+    <div class="container">
+        <p class="footer-bottom">&copy; 2026 Abdallah Houmadi SOIRFANE – Tous droits réservés.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

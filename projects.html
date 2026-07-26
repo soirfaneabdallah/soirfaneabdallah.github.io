@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projets – Abdallah Houmadi SOIRFANE</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== EN-TÊTE ===== -->
+<header class="header">
+    <div class="container header-container">
+        <div class="header-avatar">
+            <img src="assets/img/profile.jpg" alt="Abdallah Houmadi SOIRFANE" />
+        </div>
+        <div class="header-text">
+            <h1>Abdallah Houmadi SOIRFANE</h1>
+            <p class="subtitle">Master en Probabilités, Analyse, Statistique et Applications</p>
+        </div>
+    </div>
+</header>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar">
+    <div class="container nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> À propos</a></li>
+            <li><a href="research.html"><i class="fas fa-flask"></i> Recherche</a></li>
+            <li><a href="projects.html" class="active"><i class="fas fa-code"></i> Projets</a></li>
+            <li><a href="publications.html"><i class="fas fa-book"></i> Publications</a></li>
+            <li><a href="presentations.html"><i class="fas fa-chalkboard-teacher"></i> Présentations</a></li>
+            <li><a href="teaching.html"><i class="fas fa-graduation-cap"></i> Enseignement</a></li>
+            <li><a href="blog.html"><i class="fas fa-pen-fancy"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+        <div class="nav-toggle" id="nav-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== SECTION : PROJETS ===== -->
+<section class="section">
+    <div class="container">
+        <h2><i class="fas fa-code"></i> Projets</h2>
+
+        <div class="project-detail">
+            <h3>Vision Lab – Classification automatique d'espèces marines et de déchets</h3>
+            <p><strong>Collaboration :</strong> Laboratoire de Sciences Marines et Littorales (2025-2026)</p>
+            <ul>
+                <li><strong>Pipeline technique :</strong> YOLOv8n, BoT-SORT, DINOv2, ONNX, Isolation Forest</li>
+                <li><strong>Données :</strong> 28 espèces de poissons récifaux (>150 images/espèce) + 5 types de déchets</li>
+                <li><strong>Résultats :</strong> Accuracy 96%, F1 macro 0.955, modèle léger (~53k paramètres)</li>
+                <li><strong>Déploiement :</strong> Application Windows (PySide6, PyInstaller + Inno Setup) avec inférence temps réel, export PDF, serveur HTTP</li>
+            </ul>
+            <p><strong>Travaux en cours :</strong> Optimisation GPU (ONNX Runtime/DirectML), extension à 400 espèces, apprentissage fédéré.</p>
+        </div>
+
+        <div class="project-detail">
+            <h3>Master – Classification d'images de déchets par CNN</h3>
+            <p><strong>Objectif :</strong> Classification d'images de déchets ménagers et détection d'anomalies (VAE/GAN)</p>
+            <ul>
+                <li>Développement de deux CNN (3,8M et 0,56M paramètres)</li>
+                <li>93% et 92% de précision sur données publiques</li>
+                <li>Transfert learning sur données locales : 86%</li>
+                <li>Détection d'anomalies : β-VAE (F1 79%) et GAN</li>
+                <li><strong>Note :</strong> 19/20 à la soutenance</li>
+            </ul>
+            <a href="assets/pdf/memoire_master_SOIRFANE.pdf" class="btn btn-primary" download>
+                <i class="fas fa-download"></i> Télécharger le mémoire de master (PDF)
+            </a>
+        </div>
+
+        <div class="project-detail">
+            <h3>JEPA from scratch – Implémentation expérimentale</h3>
+            <p><strong>Objectif :</strong> Reproduire et comprendre les mécanismes fondamentaux des Joint Embedding Predictive Architectures</p>
+            <ul>
+                <li>Implémentation d'un encodeur (ResNet-like) et d'un prédicteur (MLP) en PyTorch</li>
+                <li>Entraînement auto-supervisé avec stop-gradient</li>
+                <li>Expérimentation sur MNIST / CIFAR-10</li>
+                <li><strong>Statut :</strong> Code en cours de développement</li>
+            </ul>
+            <a href="https://github.com/soirfaneabdallah" class="btn btn-outline" target="_blank">
+                <i class="fab fa-github"></i> Voir sur GitHub
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PIED DE PAGE ===== -->
+<footer class="footer">
+    <div class="container">
+        <p class="footer-bottom">&copy; 2026 Abdallah Houmadi SOIRFANE – Tous droits réservés.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
