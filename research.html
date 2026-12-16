@@ -1,93 +1,22 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Recherche – Abdallah Houmadi SOIRFANE</title>
-    <link rel="icon" type="image/jpg" href="assets/img/profile.jpg" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research interests in continual learning and JEPA architectures.">
+  <meta name="theme-color" content="#101c2d">
+  <title>Research — Abdallah Houmadi SOIRFANE</title>
+  <link rel="icon" type="image/png" href="assets/img/profile.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 </head>
-<body>
-
-<!-- ===== EN-TÊTE ===== -->
-<header class="header">
-    <div class="container header-container">
-        <div class="header-avatar">
-            <img src="assets/img/profile.jpg" alt="Abdallah Houmadi SOIRFANE" />
-        </div>
-        <div class="header-text">
-            <h1>Abdallah Houmadi SOIRFANE</h1>
-            <p class="subtitle">Master en Probabilités, Analyse, Statistique et Applications</p>
-        </div>
-    </div>
-</header>
-
-<!-- ===== NAVIGATION ===== -->
-<nav class="navbar">
-    <div class="container nav-container">
-        <ul class="nav-menu">
-            <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
-            <li><a href="about.html"><i class="fas fa-user"></i> À propos</a></li>
-            <li><a href="research.html" class="active"><i class="fas fa-flask"></i> Recherche</a></li>
-            <li><a href="projects.html"><i class="fas fa-code"></i> Projets</a></li>
-            <li><a href="publications.html"><i class="fas fa-book"></i> Publications</a></li>
-            <li><a href="presentations.html"><i class="fas fa-chalkboard-teacher"></i> Présentations</a></li>
-            <li><a href="teaching.html"><i class="fas fa-graduation-cap"></i> Enseignement</a></li>
-            <li><a href="blog.html"><i class="fas fa-pen-fancy"></i> Blog</a></li>
-            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
-        </ul>
-        <div class="nav-toggle" id="nav-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
-    </div>
-</nav>
-
-<!-- ===== SECTION : RECHERCHE ===== -->
-<section class="section">
-    <div class="container">
-        <h2><i class="fas fa-flask"></i> Projet de thèse</h2>
-        <div class="research-detail">
-            <h3>Apprentissage continu et modèles du monde à courbure mixte : vers une planification hiérarchique adaptative par renforcement</h3>
-            <p><strong>Encadrement :</strong> Pr. Amir Aboubacar (LMRS, Rouen) – Dr. Abdoul-hafar Halassi Bacar (LMSIA, Comores) – Dr. Laure Berti-Equille (IRD, ESPACE-DEV)</p>
-
-            <h4>Résumé</h4>
-            <p>
-                Cette thèse propose de structurer l'espace latent d'un modèle du monde <strong>JEPA</strong> comme une variété riemannienne 
-                produit à <strong>courbure mixte</strong> (hyperbolique × sphérique × euclidienne), couplée à un planificateur hiérarchique 
-                entraîné par renforcement et à des mécanismes d'apprentissage continu inspirés des neurosciences.
-            </p>
-
-            <h4>Objectifs scientifiques</h4>
-            <ul>
-                <li>Développer un encodeur JEPA sur une variété produit à courbure mixte.</li>
-                <li>Concevoir un planificateur hiérarchique (manager/worker) entraîné par RL.</li>
-                <li>Intégrer un mécanisme d'apprentissage continu (régularisation Fisher-Rao + mémoire duale).</li>
-                <li>Valider le système sur des benchmarks (Atari 100k, DMControl).</li>
-                <li>Déployer un prototype dans le secteur de la santé aux Comores (D-CARE).</li>
-            </ul>
-
-            <h4>Applications</h4>
-            <ul>
-                <li><strong>Numérisation du carnet médical</strong> : centralisation et anonymisation des données de santé.</li>
-                <li><strong>Aide au diagnostic continu</strong> : analyse des séquences de consultations médicales.</li>
-                <li><strong>Suivi en temps réel des personnes âgées</strong> : prédiction des paramètres vitaux.</li>
-            </ul>
-            <a href="assets/pdf/these_projet_SOIRFANE.pdf" class="btn btn-primary" download>
-                <i class="fas fa-download"></i> Télécharger le projet de thèse (PDF)
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- ===== PIED DE PAGE ===== -->
-<footer class="footer">
-    <div class="container">
-        <p class="footer-bottom">&copy; 2026 Abdallah Houmadi SOIRFANE – Tous droits réservés.</p>
-    </div>
-</footer>
-
-<script src="js/script.js"></script>
+<body data-page="research">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="content" class="container page-content"><header class="page-heading"><p class="eyebrow">RESEARCH</p><h1>Continual learning of representations</h1><p class="lead">Exploring the stability, plasticity and evolution of learned representations.</p></header><section class="prose-section"><h2>Research direction</h2><p>My current research direction is continual learning, with a particular interest in Joint-Embedding Predictive Architectures (JEPA) and latent representation learning.</p><p>The central question is how a model can integrate new information over time without losing previously acquired knowledge.</p></section><section class="section-block"><div class="section-intro"><p class="eyebrow">RESEARCH QUESTION</p><h2>Stability and plasticity</h2></div><div class="card-grid two"><article class="info-card"><h3>Stability</h3><p>Preserving useful knowledge acquired from previous experiences or tasks.</p></article><article class="info-card"><h3>Plasticity</h3><p>Allowing the model to adapt to new data and changes in their distribution.</p></article></div></section><section class="prose-section"><h2>Methodological directions</h2><ul class="clean-list"><li>Study memory and forgetting mechanisms in learning models.</li><li>Analyse latent representations during sequential learning.</li><li>Compare regularization and memory-replay strategies.</li><li>Evaluate methods on incremental image-classification tasks.</li></ul></section><section class="download-panel"><div><p class="eyebrow">WORKING DOCUMENT</p><h2>Research proposal</h2><p>PDF version of the research proposal.</p></div><a class="button button-primary" href="assets/pdf/these_projet_SOIRFANE.pdf" target="_blank" rel="noopener">View PDF ↗</a></section></main>
+  <div id="site-footer"></div>
 </body>
 </html>

@@ -1,100 +1,22 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>📧 Contact – Abdallah Houmadi SOIRFANE</title>
-    <link rel="icon" type="image/png" href="assets/img/favicon.png" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact details and contact form.">
+  <meta name="theme-color" content="#101c2d">
+  <title>Contact — Abdallah Houmadi SOIRFANE</title>
+  <link rel="icon" type="image/png" href="assets/img/profile.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
 </head>
-<body>
-
-<!-- ===== EN-TÊTE ===== -->
-<header class="header">
-    <div class="container header-container">
-        <div class="header-avatar">
-            <img src="assets/img/profile.jpg" alt="Abdallah Houmadi SOIRFANE" />
-        </div>
-        <div class="header-text">
-            <h1>Abdallah Houmadi SOIRFANE</h1>
-            <p class="subtitle">Master en Probabilités, Analyse, Statistique et Applications</p>
-        </div>
-    </div>
-</header>
-
-<!-- ===== NAVIGATION ===== -->
-<nav class="navbar">
-    <div class="container nav-container">
-        <ul class="nav-menu">
-            <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
-            <li><a href="about.html"><i class="fas fa-user"></i> À propos</a></li>
-            <li><a href="research.html"><i class="fas fa-flask"></i> Recherche</a></li>
-            <li><a href="projects.html"><i class="fas fa-code"></i> Projets</a></li>
-            <li><a href="publications.html"><i class="fas fa-book"></i> Publications</a></li>
-            <li><a href="presentations.html"><i class="fas fa-chalkboard-teacher"></i> Présentations</a></li>
-            <li><a href="teaching.html"><i class="fas fa-graduation-cap"></i> Enseignement</a></li>
-            <li><a href="blog.html"><i class="fas fa-pen-fancy"></i> Blog</a></li>
-            <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
-        </ul>
-        <div class="nav-toggle" id="nav-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
-    </div>
-</nav>
-
-<!-- ===== SECTION : CONTACT ===== -->
-<section class="section">
-    <div class="container">
-        <h2><i class="fas fa-envelope"></i> Contact</h2>
-
-        <div class="contact-grid">
-            <div class="contact-info">
-                <h3>Coordonnées</h3>
-                <p><i class="fas fa-envelope"></i> <a href="mailto:soirfaneabdallahhoumadi863@gmail.com">soirfaneabdallahhoumadi863@gmail.com</a></p>
-                <p><i class="fas fa-phone"></i> +269 455 66 35 / +269 325 66 35</p>
-                <p><i class="fas fa-map-marker-alt"></i> Moroni, Comores</p>
-
-                <h3>Réseaux sociaux</h3>
-                <div class="social-links">
-                    <a href="https://km.linkedin.com/in/soirfane-abdallah-houmadi-7576a32a6" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/soirfaneabdallah" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="#"><i class="fab fa-orcid"></i></a>
-                </div>
-
-                <h3>Affiliation</h3>
-                <p><strong>LMRS</strong> – Laboratoire de Mathématiques Raphaël Salem (UMR 6085)</p>
-                <p><strong>LMSIA</strong> – Laboratoire de Mathématiques, Statistique, Informatique et Applications</p>
-            </div>
-
-            <div class="contact-form-container">
-                <h3>Envoyez-moi un message</h3>
-                <!-- ✅ FORMULAIRE AVEC ENVOI RÉEL VIA FORMSPREE -->
-                <form class="contact-form" action="https://formspree.io/f/maqrlrev" method="POST">
-                    <input type="text" name="name" placeholder="Votre nom" required />
-                    <input type="email" name="_replyto" placeholder="Votre email" required />
-                    <input type="text" name="subject" placeholder="Sujet" />
-                    <textarea name="message" rows="5" placeholder="Votre message..." required></textarea>
-                    <!-- Redirection après envoi (optionnel) -->
-                    <input type="hidden" name="_next" value="https://soirfaneabdallah.github.io/merci.html" />
-                    <button type="submit" class="btn btn-primary">Envoyer</button>
-                </form>
-                <p style="font-size: 0.85rem; color: #6a7a8e; margin-top: 10px;">
-                    <i class="fas fa-lock"></i> Vos données sont sécurisées et ne seront pas partagées.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ===== PIED DE PAGE ===== -->
-<footer class="footer">
-    <div class="container">
-        <p class="footer-bottom">&copy; 2026 Abdallah Houmadi SOIRFANE – Tous droits réservés.</p>
-    </div>
-</footer>
-
-<script src="js/script.js"></script>
+<body data-page="contact">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="content" class="container page-content"><header class="page-heading"><p class="eyebrow">CONTACT</p><h1>Get in touch</h1><p class="lead">For questions about my work or potential scientific collaborations.</p></header><div class="contact-layout"><section class="contact-details"><h2>Contact details</h2><p><span class="detail-label">E-mail</span><a href="mailto:soirfaneabdallahhoumadi863@gmail.com">soirfaneabdallahhoumadi863@gmail.com</a></p><p><span class="detail-label">Location</span>Moroni, Union of the Comoros</p><p><span class="detail-label">GitHub</span><a href="https://github.com/soirfaneabdallah" target="_blank" rel="noopener">github.com/soirfaneabdallah ↗</a></p><p><span class="detail-label">LinkedIn</span><a href="https://km.linkedin.com/in/soirfane-abdallah-houmadi-7576a32a6" target="_blank" rel="noopener">LinkedIn profile ↗</a></p></section><section class="contact-form-panel"><h2>Contact form</h2><form action="https://formspree.io/f/maqrlrev" method="POST"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required><label for="email">Email address</label><input id="email" name="_replyto" type="email" autocomplete="email" required><label for="subject">Subject</label><input id="subject" name="subject"><label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea><input type="hidden" name="_next" value="https://soirfaneabdallah.github.io/merci.html"><button class="button button-primary" type="submit">Send message</button></form></section></div></main>
+  <div id="site-footer"></div>
 </body>
 </html>
